@@ -9,7 +9,7 @@ import { join } from "node:path";
 // in the final clause instead of merely reporting the incident.
 
 const ENTRY =
-  "refactor: minor cleanup (214 files changed, 4,096 insertions, 4,095 deletions). One line survived. It says TODO.";
+  "refactor: minor cleanup (214 files changed, 4,096 insertions, 4,095 deletions — net: one TODO)";
 
 function outputDir(): string {
   const fromEnv = process.env.MAKEFUN_OUTPUT_DIR;
